@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="skarduSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="45%" stop-color="#38bdf8" />
+      <stop offset="70%" stop-color="#bae6fd" />
+      <stop offset="100%" stop-color="#f0f9ff" />
+    </linearGradient>
+    <linearGradient id="lakeWater" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="40%" stop-color="#0369a1" />
+      <stop offset="100%" stop-color="#075985" />
+    </linearGradient>
+    <linearGradient id="snowPeak" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="60%" stop-color="#e2e8f0" />
+      <stop offset="100%" stop-color="#94a3b8" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#skarduSky)" />
+
+  <!-- Sun -->
+  <circle cx="680" cy="90" r="36" fill="#fef08a" opacity="0.9" />
+
+  <!-- Karakoram Mountain Peaks (Distant) -->
+  <polygon points="0,260 160,110 320,260" fill="url(#snowPeak)" />
+  <polygon points="120,260 220,150 320,260" fill="#64748b" opacity="0.5" />
+
+  <!-- Center Giant Peak (K2 / Karakoram symbol) -->
+  <polygon points="200,280 400,60 600,280" fill="url(#snowPeak)" />
+  <polygon points="400,60 600,280 460,280" fill="#475569" opacity="0.4" />
+  <!-- Snow Cap Ridge -->
+  <polygon points="400,60 360,120 400,100 440,130" fill="#ffffff" />
+
+  <!-- Right Mountain Ridge -->
+  <polygon points="480,280 640,100 800,280" fill="url(#snowPeak)" />
+
+  <!-- Midground Pine Hills -->
+  <polygon points="-40,320 180,200 400,320" fill="#064e3b" />
+  <polygon points="360,320 580,180 840,320" fill="#047857" />
+
+  <!-- Lower Kachura / Shangrila Lake -->
+  <rect x="0" y="300" width="800" height="150" fill="url(#lakeWater)" />
+
+  <!-- Shangrila Pagoda Resort House on Lake -->
+  <g transform="translate(480, 230)">
+    <!-- Pagoda Roof Level 1 (Top) -->
+    <polygon points="60,20 10,50 110,50" fill="#dc2626" />
+    <rect x="35" y="50" width="50" height="20" fill="#fef08a" />
+    <!-- Pagoda Roof Level 2 (Main) -->
+    <polygon points="60,65 -10,95 130,95" fill="#dc2626" />
+    <!-- Base House -->
+    <rect x="15" y="95" width="90" height="45" fill="#fef3c7" stroke="#b45309" stroke-width="2" />
+    <!-- Pillars on Water -->
+    <rect x="25" y="140" width="8" height="20" fill="#78350f" />
+    <rect x="55" y="140" width="8" height="20" fill="#78350f" />
+    <rect x="85" y="140" width="8" height="20" fill="#78350f" />
+  </g>
+
+  <!-- Pine Tree Silhouettes Left Bank -->
+  <g fill="#022c22">
+    <polygon points="60,320 80,240 100,320" />
+    <polygon points="90,330 115,220 140,330" />
+    <polygon points="130,340 150,260 170,340" />
+  </g>
+
+  <!-- Lake Ripple Lines -->
+  <ellipse cx="540" cy="390" rx="140" ry="10" fill="#38bdf8" opacity="0.3" />
+  <ellipse cx="280" cy="380" rx="180" ry="12" fill="#38bdf8" opacity="0.25" />
+
+  <rect x="0" y="425" width="800" height="25" fill="#075985" />
+</svg>

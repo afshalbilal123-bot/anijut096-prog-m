@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="defPkgSky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#047857" />
+      <stop offset="50%" stop-color="#0f766e" />
+      <stop offset="100%" stop-color="#0e7490" />
+    </linearGradient>
+    <linearGradient id="defGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="50%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#defPkgSky)" />
+
+  <!-- Geometric Globe Grid Pattern -->
+  <g stroke="#ffffff" stroke-width="1.5" opacity="0.15" fill="none">
+    <circle cx="400" cy="225" r="180" />
+    <ellipse cx="400" cy="225" rx="180" ry="80" />
+    <ellipse cx="400" cy="225" rx="80" ry="180" />
+    <line x1="220" y1="225" x2="580" y2="225" />
+    <line x1="400" y1="45" x2="400" y2="405" />
+  </g>
+
+  <!-- Flying Airplane with Arc Flight Route -->
+  <path d="M 120 340 Q 400 80 680 180" fill="none" stroke="url(#defGold)" stroke-width="3" stroke-dasharray="8 6" />
+
+  <g transform="translate(680, 180) rotate(25) scale(0.9)">
+    <path d="M 0 0 L -35 -15 L -25 -5 L -55 -10 L -65 -5 L -45 5 L -60 15 L -50 18 L -30 10 L -10 15 Z" fill="#ffffff" filter="drop-shadow(0 4px 6px rgba(0,0,0,0.3))" />
+  </g>
+
+  <!-- Center Travel Icon Elements -->
+  <g transform="translate(400, 225)">
+    <circle cx="0" cy="0" r="65" fill="#042f2e" stroke="url(#defGold)" stroke-width="3" />
+    <!-- Compass Star -->
+    <polygon points="0,-45 10,-12 45,0 10,12 0,45 -10,12 -45,0 -10,-12" fill="url(#defGold)" />
+    <circle cx="0" cy="0" r="6" fill="#042f2e" />
+  </g>
+
+  <rect x="0" y="415" width="800" height="35" fill="#042f2e" />
+  <rect x="0" y="412" width="800" height="3" fill="url(#defGold)" />
+</svg>

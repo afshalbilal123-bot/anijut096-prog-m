@@ -1,0 +1,6 @@
+{
+  "name": "Safir Travel Agency CRM - Pakistan",
+  "description": "Production-grade Pakistani Travel Agency CRM featuring Flight, Umrah, Hajj, Visa, Hotel, Transport, Tour Packages, Accounting with JazzCash/Easypaisa/Banks, Payroll, Document Management, Customer Portal, and Printable Invoices/Vouchers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

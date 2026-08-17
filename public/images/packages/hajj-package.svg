@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="hajjSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b" />
+      <stop offset="40%" stop-color="#312e81" />
+      <stop offset="80%" stop-color="#78350f" />
+      <stop offset="100%" stop-color="#b45309" />
+    </linearGradient>
+    <linearGradient id="towerGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="50%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#b45309" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#hajjSky)" />
+
+  <!-- Pilgrimage Sun Glow -->
+  <circle cx="400" cy="240" r="180" fill="#fef08a" opacity="0.25" />
+
+  <!-- Makkah Royal Clock Tower (Abraj Al-Bait) Silhouette -->
+  <g transform="translate(400, 20)">
+    <!-- Tower Spire & Crescent -->
+    <path d="M 5 -10 A 15 15 0 1 1 -5 10 A 11 11 0 1 0 5 -10 Z" fill="url(#towerGold)" />
+    <polygon points="0,5 -10,90 10,90" fill="url(#towerGold)" />
+    <!-- Clock Face Housing -->
+    <rect x="-45" y="90" width="90" height="90" rx="6" fill="#1e293b" stroke="url(#towerGold)" stroke-width="3" />
+    <!-- Clock Face -->
+    <circle cx="0" cy="135" r="32" fill="#ffffff" />
+    <circle cx="0" cy="135" r="30" fill="#0f172a" />
+    <circle cx="0" cy="135" r="3" fill="url(#towerGold)" />
+    <line x1="0" y1="135" x2="0" y2="115" stroke="url(#towerGold)" stroke-width="2" />
+    <line x1="0" y1="135" x2="16" y2="135" stroke="url(#towerGold)" stroke-width="2" />
+    <!-- Main Tower Body -->
+    <polygon points="-55,180 55,180 65,340 -65,340" fill="#0f172a" />
+    <!-- Side Towers -->
+    <rect x="-105" y="220" width="45" height="120" fill="#1e293b" />
+    <polygon points="-110,220 -82,170 -55,220" fill="url(#towerGold)" />
+    <rect x="60" y="220" width="45" height="120" fill="#1e293b" />
+    <polygon points="55,220 82,170 110,220" fill="url(#towerGold)" />
+  </g>
+
+  <!-- Mina White Tents Field in Valley -->
+  <g fill="#f8fafc" opacity="0.95" stroke="#cbd5e1" stroke-width="1">
+    <!-- Row 1 -->
+    <polygon points="40,380 70,320 100,380" />
+    <polygon points="90,380 120,320 150,380" />
+    <polygon points="140,380 170,320 200,380" />
+    <polygon points="190,380 220,320 250,380" />
+    <!-- Row Right -->
+    <polygon points="550,380 580,320 610,380" />
+    <polygon points="600,380 630,320 660,380" />
+    <polygon points="650,380 680,320 710,380" />
+    <polygon points="700,380 730,320 760,380" />
+  </g>
+
+  <!-- Central Kaaba Silhouette at Foreground Base -->
+  <g transform="translate(400, 360)">
+    <polygon points="-50,20 0,45 0,-35 -50,-55" fill="#020617" />
+    <polygon points="0,45 50,20 50,-55 0,-35" fill="#0f172a" />
+    <polygon points="-50,-55 0,-35 50,-55 0,-70" fill="#020617" />
+    <polygon points="-50,-35 0,-15 0,-22 -50,-42" fill="url(#towerGold)" />
+    <polygon points="0,-15 50,-35 50,-42 0,-22" fill="url(#towerGold)" />
+  </g>
+
+  <!-- Foreground base border -->
+  <rect x="0" y="415" width="800" height="35" fill="#0f172a" />
+  <rect x="0" y="412" width="800" height="3" fill="url(#towerGold)" />
+</svg>

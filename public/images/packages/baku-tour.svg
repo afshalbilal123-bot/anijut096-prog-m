@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bakuNight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#020617" />
+      <stop offset="40%" stop-color="#0f172a" />
+      <stop offset="80%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <linearGradient id="flameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ef4444" />
+      <stop offset="50%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#eab308" />
+    </linearGradient>
+    <linearGradient id="flameBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bakuNight)" />
+
+  <!-- Caspian Sea Horizon & Reflection -->
+  <rect x="0" y="320" width="800" height="130" fill="#0369a1" opacity="0.8" />
+  <rect x="0" y="360" width="800" height="90" fill="#082f49" />
+
+  <!-- Stars -->
+  <g fill="#ffffff" opacity="0.6">
+    <circle cx="150" cy="50" r="1.5" /><circle cx="280" cy="70" r="1" /><circle cx="650" cy="40" r="1.5" /><circle cx="720" cy="80" r="1" />
+  </g>
+
+  <!-- Modern Baku Skyline Silhouettes -->
+  <g fill="#0f172a">
+    <!-- Heydar Aliyev Centre organic curved silhouette left -->
+    <path d="M 40 320 C 80 280 140 260 200 320 Z" fill="#1e293b" />
+    <path d="M 120 320 C 160 240 220 220 300 320 Z" fill="#334155" />
+    <!-- City Skyline Blocks Right -->
+    <rect x="580" y="240" width="40" height="80" />
+    <rect x="630" y="200" width="45" height="120" />
+    <rect x="685" y="250" width="35" height="70" />
+    <rect x="730" y="220" width="40" height="100" />
+  </g>
+
+  <!-- Iconic 3 Flame Towers (Baku) -->
+  <!-- Flame Tower 1 (Left) -->
+  <path d="M 330 320 C 320 240 330 160 360 90 C 385 160 395 240 385 320 Z" fill="url(#flameGrad)" />
+  <!-- Flame Tower 2 (Center - Tallest) -->
+  <path d="M 390 320 C 380 220 390 120 425 50 C 455 120 465 220 455 320 Z" fill="url(#flameBlue)" />
+  <!-- Flame Tower 3 (Right) -->
+  <path d="M 460 320 C 450 250 460 170 490 110 C 515 170 525 250 515 320 Z" fill="url(#flameGrad)" />
+
+  <!-- Caspian Boulevard Promenade / Ferris Wheel Base -->
+  <ellipse cx="400" cy="380" rx="360" ry="12" fill="#0284c7" opacity="0.4" />
+
+  <rect x="0" y="420" width="800" height="30" fill="#020617" />
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="av1Bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="60" fill="url(#av1Bg)" />
+  <circle cx="60" cy="46" r="22" fill="#fed7aa" />
+  <!-- Hair / Grooming -->
+  <path d="M 38 42 C 38 28 50 22 60 22 C 70 22 82 28 82 42 C 82 34 74 27 60 27 C 46 27 38 34 38 42 Z" fill="#334155" />
+  <!-- Suit & Tie -->
+  <path d="M 28 104 C 28 80 42 74 60 74 C 78 74 92 80 92 104 Z" fill="#047857" />
+  <polygon points="60,74 54,88 60,104 66,88" fill="#f59e0b" />
+  <polygon points="56,74 60,82 64,74" fill="#ffffff" />
+</svg>
